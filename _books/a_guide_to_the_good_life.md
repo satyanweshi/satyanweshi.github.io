@@ -10,7 +10,7 @@ buy_link: https://www.amazon.in/Guide-Good-Life-Ancient-Stoic-ebook/dp/B0040JHNQ
 started: 2026-11-29
 finished: 
 released: 2008
-stars: 5
+stars: 
 # goodreads_review: 3311742
 status: Reading
 ---

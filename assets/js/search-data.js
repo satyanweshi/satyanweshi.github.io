@@ -92,11 +92,26 @@ ninja.data = [{
             window.location.href = "/blog/2025/ai-takeaways-2025/";
           
         },
-      },{id: "books-banaras-city-of-light",
+      },{id: "books-a-guide-to-the-good-life-the-ancient-art-of-stoic-joy",
+          title: 'A Guide To The Good Life: The Ancient Art of Stoic Joy',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/a_guide_to_the_good_life/";
+            },},{id: "books-banaras-city-of-light",
           title: 'Banaras City of Light',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/banaras_city_of_light/";
+            },},{id: "books-flesh",
+          title: 'Flesh',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/flesh_david_szalay/";
+            },},{id: "books-ganga-the-constant-goddess",
+          title: 'Ganga: The Constant Goddess',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/ganga_anuja_chandramouli/";
             },},{id: "books-if-you-could-see-me-now",
           title: 'If You Could See Me Now',
           description: "",
@@ -117,6 +132,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/ramrajya/";
+            },},{id: "books-streetwise-getting-to-and-through-goldman-sachs",
+          title: 'Streetwise: Getting To and Through Goldman Sachs',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/streetwise_lloyd_blankfein/";
             },},{id: "books-the-living-mountain",
           title: 'The Living Mountain',
           description: "",
